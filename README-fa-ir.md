@@ -199,7 +199,7 @@
 - [blackwhite084/playwright-plus-python-mcp](https://github.com/blackwhite084/playwright-plus-python-mcp) 🐍 - یک سرور پایتون MCP با استفاده از Playwright برای اتوماسیون مرورگر، مناسب‌تر برای llm
 - [browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) 🎖️ 📇 - اتوماسیون تعاملات مرورگر در ابر (مانند پیمایش وب، استخراج داده، پر کردن فرم و موارد دیگر)
 - [browsermcp/mcp](https://github.com/browsermcp/mcp) 📇 🏠 - اتوماسیون مرورگر محلی Chrome شما
-- [co-browser/browser-use-mcp-server](https://github.com/co-browser/browser-use-mcp-server) 🐍 - browser-use بسته‌بندی شده به عنوان یک سرور MCP با انتقال SSE. شامل یک dockerfile برای اجرای chromium در docker + یک سرور vnc.
+- [kontext-security/browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server) 🐍 - browser-use بسته‌بندی شده به عنوان یک سرور MCP با انتقال SSE. شامل یک dockerfile برای اجرای chromium در docker + یک سرور vnc.
 - [eat-pray-ai/yutu](https://github.com/eat-pray-ai/yutu) 🏎️ 🏠 🍎 🐧 🪟 - یک سرور MCP و CLI کاملاً کاربردی برای YouTube برای اتوماسیون عملیات YouTube
 - [executeautomation/playwright-mcp-server](https://github.com/executeautomation/mcp-playwright) 📇 - یک سرور MCP با استفاده از Playwright برای اتوماسیون مرورگر و استخراج وب
 - [eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp) 📇 🏠 - یک سرور MCP همراه با یک افزونه مرورگر که به کلاینت‌های LLM امکان کنترل مرورگر کاربر (Firefox) را می‌دهد.
@@ -346,12 +346,12 @@
 - [jagan-shanmugam/mattermost-mcp-host](https://github.com/jagan-shanmugam/mattermost-mcp-host) 🐍 🏠 - یک سرور MCP همراه با میزبان MCP که دسترسی به تیم‌ها، کانال‌ها و پیام‌های Mattermost را فراهم می‌کند. میزبان MCP به عنوان یک ربات در Mattermost با دسترسی به سرورهای MCP که می‌توانند پیکربندی شوند، یکپارچه شده است.
 - [jaipandya/producthunt-mcp-server](https://github.com/jaipandya/producthunt-mcp-server) 🐍 🏠 - سرور MCP برای Product Hunt. تعامل با پست‌های پرطرفدار، نظرات، مجموعه‌ها، کاربران و موارد دیگر.
 - [joinly-ai/joinly](https://github.com/joinly-ai/joinly) 🐍☁️ - سرور MCP برای تعامل با پلتفرم‌های جلسات مبتنی بر مرورگر (Zoom، Teams، Google Meet). به عامل‌های هوش مصنوعی امکان ارسال ربات‌ها به جلسات آنلاین، جمع‌آوری رونوشت‌های زنده، صحبت کردن متن و ارسال پیام در چت جلسه را می‌دهد.
-- [keturiosakys/bluesky-context-server](https://github.com/keturiosakys/bluesky-context-server) 📇 ☁️ - یکپارچه‌سازی با نمونه Bluesky برای کوئری و تعامل
+- [laulauland/bluesky-context-server](https://github.com/laulauland/bluesky-context-server) 📇 ☁️ - یکپارچه‌سازی با نمونه Bluesky برای کوئری و تعامل
 - [khan2a/telephony-mcp-server](https://github.com/khan2a/telephony-mcp-server) 🐍 💬 - سرور تلفنی MCP برای اتوماسیون تماس‌های صوتی با تبدیل گفتار به متن و تشخیص گفتار برای خلاصه‌سازی مکالمات تماس. ارسال و دریافت SMS، تشخیص پست صوتی و یکپارچه‌سازی با APIهای Vonage برای گردش‌های کاری تلفنی پیشرفته.
 - [korotovsky/slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) 📇 ☁️ - قدرتمندترین سرور MCP برای فضاهای کاری Slack.
 - [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) 🐍 🏎️ - یک سرور MCP برای جستجوی پیام‌های شخصی WhatsApp، مخاطبین و ارسال پیام به افراد یا گروه‌ها
 - [line/line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) 🎖 📇 ☁️ - سرور MCP برای یکپارچه‌سازی حساب رسمی LINE
-- [OverQuotaAI/chatterboxio-mcp-server](https://github.com/OverQuotaAI/chatterboxio-mcp-server) 📇 ☁️ - پیاده‌سازی سرور MCP برای ChatterBox.io، که به عامل‌های هوش مصنوعی امکان ارسال ربات‌ها به جلسات آنلاین (Zoom، Google Meet) و به دست آوردن رونوشت‌ها و ضبط‌ها را می‌دهد.
+- [ChatterBoxIO/chatterboxio-mcp-server](https://github.com/ChatterBoxIO/chatterboxio-mcp-server) 📇 ☁️ - پیاده‌سازی سرور MCP برای ChatterBox.io، که به عامل‌های هوش مصنوعی امکان ارسال ربات‌ها به جلسات آنلاین (Zoom، Google Meet) و به دست آوردن رونوشت‌ها و ضبط‌ها را می‌دهد.
 - [wyattjoh/imessage-mcp](https://github.com/wyattjoh/imessage-mcp) 📇 🏠 🍎 - یک سرور Model Context Protocol برای خواندن داده‌های iMessage از macOS.
 - [sawa-zen/vrchat-mcp](https://github.com/sawa-zen/vrchat-mcp) - 📇 🏠 این یک سرور MCP برای تعامل با VRChat API است. می‌توانید اطلاعات مربوط به دوستان، دنیاها، آواتارها و موارد دیگر را در VRChat بازیابی کنید.
 - [softeria/ms-365-mcp-server](https://github.com/softeria/ms-365-mcp-server) 📇 ☁️ - سرور MCP که به Microsoft Office و کل مجموعه Microsoft 365 با استفاده از Graph API (شامل Outlook، ایمیل، فایل‌ها، Excel، تقویم) متصل می‌شود
@@ -408,7 +408,7 @@
 - [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server) 🏎️ 🏠 – یک سرور MCP چند-پایگاه داده با کارایی بالا ساخته شده با Golang، که از MySQL و PostgreSQL پشتیبانی می‌کند (NoSQL به زودی). شامل ابزارهای داخلی برای اجرای کوئری، مدیریت تراکنش، کاوش schema، ساخت کوئری و تحلیل عملکرد، با یکپارچه‌سازی یکپارچه Cursor برای گردش‌های کاری پیشرفته پایگاه داده.
 - [furey/mongodb-lens](https://github.com/furey/mongodb-lens) 📇 🏠 - MongoDB Lens: سرور MCP کاملاً مجهز برای پایگاه‌های داده MongoDB
 - [gannonh/firebase-mcp](https://github.com/gannonh/firebase-mcp) 🔥 ⛅️ - خدمات Firebase شامل Auth، Firestore و Storage.
-- [get-convex/convex-backend](https://stack.convex.dev/convex-mcp-server) 📇 ☁️ - یکپارچه‌سازی پایگاه داده Convex برای بازرسی جداول، توابع و اجرای کوئری‌های یک‌باره ([منبع](https://github.com/get-convex/convex-backend/blob/main/npm-packages/convex/src/cli/mcp.ts))
+- [convex/convex-backend](https://stack.convex.dev/convex-mcp-server) 📇 ☁️ - یکپارچه‌سازی پایگاه داده Convex برای بازرسی جداول، توابع و اجرای کوئری‌های یک‌باره ([منبع](https://github.com/convex/convex-backend/blob/main/npm-packages/convex/src/cli/mcp.ts))
 - [googleapis/genai-toolbox](https://github.com/googleapis/genai-toolbox) 🏎️ ☁️ - سرور MCP منبع باز متخصص در ابزارهای آسان، سریع و امن برای پایگاه‌های داده.
 - [GreptimeTeam/greptimedb-mcp-server](https://github.com/GreptimeTeam/greptimedb-mcp-server) 🐍 🏠 - سرور MCP برای کوئری GreptimeDB.
 - [hannesrudolph/sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server) 🐍 🏠 - یک سرور MCP که دسترسی ایمن و فقط-خواندنی به پایگاه‌های داده SQLite را از طریق Model Context Protocol (MCP) فراهم می‌کند. این سرور با چارچوب FastMCP ساخته شده است که به LLMها امکان کاوش و کوئری پایگاه‌های داده SQLite با ویژگی‌های ایمنی داخلی و اعتبارسنجی کوئری را می‌دهد.
@@ -512,7 +512,7 @@
 - [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) 📇 ☁️ 🏠 – یک سیستم مدیریت وظایف متمرکز بر برنامه‌نویسی که عامل‌های کدنویسی مانند Cursor AI را با حافظه وظایف پیشرفته، خود-بازتابی و مدیریت وابستگی تقویت می‌کند. [ShrimpTaskManager](https://cjo4m06.github.io/mcp-shrimp-task-manager)
 - [ckanthony/gin-mcp](https://github.com/ckanthony/gin-mcp) 🏎️ ☁️ 📟 🪟 🐧 🍎 - یک کتابخانه Go با پیکربندی صفر برای در معرض دید قرار دادن خودکار APIهای موجود چارچوب وب Gin به عنوان ابزارهای MCP.
 - [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) 🐍 🏠 - یکپارچه‌سازی با Docker برای مدیریت کانتینرها، ایمیج‌ها، volumeها و شبکه‌ها.
-- [CodeLogicIncEngineering/codelogic-mcp-server](https://github.com/CodeLogicIncEngineering/codelogic-mcp-server) 🎖️ 🐍 ☁️ 🍎 🪟 🐧 - سرور MCP رسمی برای CodeLogic، که دسترسی به تحلیل‌های وابستگی کد، تحلیل ریسک معماری و ابزارهای ارزیابی تأثیر را فراهم می‌کند.
+- [lineai-intelligence/lineai-mcp-server](https://github.com/lineai-intelligence/lineai-mcp-server) 🎖️ 🐍 ☁️ 🍎 🪟 🐧 - سرور MCP رسمی برای CodeLogic، که دسترسی به تحلیل‌های وابستگی کد، تحلیل ریسک معماری و ابزارهای ارزیابی تأثیر را فراهم می‌کند.
 - [Comet-ML/Opik-MCP](https://github.com/comet-ml/opik-mcp) 🎖️ 📇 ☁️ 🏠 - از زبان طبیعی برای کاوش در قابلیت مشاهده LLM، traceها و داده‌های نظارتی که توسط Opik ثبت شده‌اند، استفاده کنید.
 - [ConfigCat/mcp-server](https://github.com/configcat/mcp-server) 🎖️ 📇 ☁️ - سرور MCP برای تعامل با پلتفرم feature flag ConfigCat. از مدیریت feature flagها، configها، محیط‌ها، محصولات و سازمان‌ها پشتیبانی می‌کند.
 - [cqfn/aibolit-mcp-server](https://github.com/cqfn/aibolit-mcp-server) ☕ - کمک به عامل هوش مصنوعی شما در شناسایی نقاط داغ برای Refactoring؛ کمک به هوش مصنوعی برای درک چگونگی 'بهتر کردن کد'
@@ -652,7 +652,7 @@
 - [phisanti/MCPR](https://github.com/phisanti/MCPR) 🏠 🍎 🪟 🐧 - Model Context Protocol برای R: به عامل‌های هوش مصنوعی امکان مشارکت در جلسات زنده تعاملی R را می‌دهد.
 - [reading-plus-ai/mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration) 🐍 ☁️ - کاوش داده خودکار را بر روی مجموعه داده‌های مبتنی بر csv. امکان‌پذیر می‌کند و بینش‌های هوشمند را با حداقل تلاش فراهم می‌کند.
 - [subelsky/bundler_mcp](https://github.com/subelsky/bundler_mcp) 💎 🏠 - به عامل‌ها امکان می‌دهد اطلاعات محلی در مورد وابستگی‌ها را در `Gemfile` یک پروژه Ruby کوئری کنند.
-- [Bright-L01/networkx-mcp-server](https://github.com/Bright-L01/networkx-mcp-server) 🐍 🏠 - اولین یکپارچه‌سازی NetworkX برای Model Context Protocol، که تحلیل و تجسم گراف را مستقیماً در مکالمات هوش مصنوعی امکان‌پذیر می‌کند. از ۱۳ عملیات شامل الگوریتم‌های مرکزیت، تشخیص جامعه، PageRank و تجسم گراف پشتیبانی می‌کند.
+- [brightlikethelight/networkx-mcp-server](https://github.com/brightlikethelight/networkx-mcp-server) 🐍 🏠 - اولین یکپارچه‌سازی NetworkX برای Model Context Protocol، که تحلیل و تجسم گراف را مستقیماً در مکالمات هوش مصنوعی امکان‌پذیر می‌کند. از ۱۳ عملیات شامل الگوریتم‌های مرکزیت، تشخیص جامعه، PageRank و تجسم گراف پشتیبانی می‌کند.
 - [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) 📇 🏠 - یک سرور MCP برای تبدیل تقریباً هر فایل یا محتوای وب به Markdown
 
 ### 📟 <a name="embedded-system"></a>سیستم تعبیه‌شده
@@ -787,7 +787,7 @@
 - [tatumio/blockchain-mcp](https://github.com/tatumio/blockchain-mcp) ☁️ - سرور MCP برای داده‌های بلاکچین. دسترسی به API بلاکچین Tatum را در بیش از ۱۳۰ شبکه با ابزارهایی شامل RPC Gateway و بینش‌های داده بلاکچین فراهم می‌کند.
 - [ThomasMarches/substrate-mcp-rs](https://github.com/ThomasMarches/substrate-mcp-rs) 🦀 🏠 - یک پیاده‌سازی سرور MCP برای تعامل با بلاکچین‌های مبتنی بر Substrate. ساخته شده با Rust و ارتباط با crate [subxt](https://github.com/paritytech/subxt).
 - [tooyipjee/yahoofinance-mcp](https://github.com/tooyipjee/yahoofinance-mcp.git) 📇 ☁️ - نسخه TS از yahoo finance mcp.
-- [Trade-Agent/trade-agent-mcp](https://github.com/Trade-Agent/trade-agent-mcp.git) 🎖️ ☁️ - سهام و کریپتو را در کارگزاری‌های رایج (Robinhood، E*Trade، Coinbase، Kraken) از طریق سرور MCP Trade Agent معامله کنید.
+- [trade-it-inc/trade-it-mcp](https://github.com/trade-it-inc/trade-it-mcp) 🎖️ ☁️ - سهام و کریپتو را در کارگزاری‌های رایج (Robinhood، E*Trade، Coinbase، Kraken) از طریق سرور MCP Trade Agent معامله کنید.
 - [twelvedata/mcp](https://github.com/twelvedata/mcp) 🐍 ☁️ - با APIهای [Twelve Data](https://twelvedata.com) تعامل داشته باشید تا به داده‌های بازار مالی بی‌درنگ و تاریخی برای عامل‌های هوش مصنوعی خود دسترسی پیدا کنید.
 - [wowinter13/solscan-mcp](https://github.com/wowinter13/solscan-mcp) 🦀 🏠 - یک ابزار MCP برای کوئری تراکنش‌های Solana با استفاده از زبان طبیعی با Solscan API.
 - [Wuye-AI/mcp-server-wuye-ai](https://github.com/wuye-ai/mcp-server-wuye-ai) 🎖️ 📇 ☁️ - یک سرور MCP که با قابلیت‌های پلتفرم CRIC Wuye AI، یک دستیار هوشمند ویژه برای صنعت مدیریت املاک، تعامل دارد.
@@ -813,7 +813,7 @@
 - [pab1ito/chess-mcp](https://github.com/pab1it0/chess-mcp) 🐍 ☁️ - به داده‌های بازیکن Chess.com، سوابق بازی و سایر اطلاعات عمومی از طریق رابط‌های استاندارد MCP دسترسی پیدا کنید و به دستیاران هوش مصنوعی امکان جستجو و تحلیل اطلاعات شطرنج را می‌دهد.
 - [rishijatia/fantasy-pl-mcp](https://github.com/rishijatia/fantasy-pl-mcp/) 🐍 ☁️ - یک سرور MCP برای داده‌های بی‌درنگ Fantasy Premier League و ابزارهای تحلیل.
 - [sonirico/mcp-stockfish](https://github.com/sonirico/mcp-stockfish) - 🏎️ 🏠 🍎 🪟 🐧️ سرور MCP که سیستم‌های هوش مصنوعی را به موتور شطرنج Stockfish متصل می‌کند.
-- [stefan-xyz/mcp-server-runescape](https://github.com/stefan-xyz/mcp-server-runescape) 📇 - یک سرور MCP با ابزارهایی برای تعامل با داده‌های RuneScape (RS) و Old School RuneScape (OSRS)، شامل قیمت آیتم‌ها، امتیازات بازیکنان و موارد دیگر.
+- [stjepko-xyz/mcp-server-runescape](https://github.com/stjepko-xyz/mcp-server-runescape) 📇 - یک سرور MCP با ابزارهایی برای تعامل با داده‌های RuneScape (RS) و Old School RuneScape (OSRS)، شامل قیمت آیتم‌ها، امتیازات بازیکنان و موارد دیگر.
 - [tomholford/mcp-tic-tac-toe](https://github.com/tomholford/mcp-tic-tac-toe) 🏎️ 🏠 - با استفاده از این سرور MCP در برابر یک حریف هوش مصنوعی Tic Tac Toe بازی کنید.
 
 ### 🧠 <a name="knowledge--memory"></a>دانش و حافظه
@@ -852,7 +852,7 @@
 
 - [briandconnelly/mcp-server-ipinfo](https://github.com/briandconnelly/mcp-server-ipinfo) 🐍 ☁️  - موقعیت جغرافیایی آدرس IP و اطلاعات شبکه با استفاده از IPInfo API
 - [cqtrinv/trinvmcp](https://github.com/cqtrinv/trinvmcp) 📇 ☁️ - کاوش کمون‌ها و قطعات کاداستر فرانسه بر اساس نام و سطح
-- [devilcoder01/weather-mcp-server](https://github.com/devilcoder01/weather-mcp-server) 🐍 ☁️ - دسترسی به داده‌های هواشناسی بی‌درنگ برای هر مکان با استفاده از WeatherAPI.com API، که پیش‌بینی‌های دقیق و شرایط فعلی را فراهم می‌کند.
+- [sjanaX01/weather-mcp-server](https://github.com/sjanaX01/weather-mcp-server) 🐍 ☁️ - دسترسی به داده‌های هواشناسی بی‌درنگ برای هر مکان با استفاده از WeatherAPI.com API، که پیش‌بینی‌های دقیق و شرایط فعلی را فراهم می‌کند.
 - [ip2location/mcp-ip2location-io](https://github.com/ip2location/mcp-ip2location-io) 🐍 ☁️  - سرور MCP رسمی IP2Location.io برای به دست آوردن موقعیت جغرافیایی، پراکسی و اطلاعات شبکه یک آدرس IP با استفاده از IP2Location.io API.
 - [isdaniel/mcp_weather_server](https://github.com/isdaniel/mcp_weather_server) 🐍 ☁️ - دریافت اطلاعات هواشناسی از https://api.open-meteo.com API.
 - [ipfind/ipfind-mcp-server](https://github.com/ipfind/ipfind-mcp-server) 🐍 ☁️ - سرویس مکان آدرس IP با استفاده از [IP Find](https://ipfind.com) API
@@ -912,7 +912,7 @@
 قابلیت مدیریت چندرسانه‌ای مانند ویرایش صدا و ویدیو، پخش، تبدیل فرمت را فراهم می‌کند، همچنین شامل فیلترهای ویدیویی، بهبودها و غیره می‌شود
 
 - [ananddtyagi/gif-creator-mcp](https://github.com/ananddtyagi/gif-creator-mcp/tree/main) 📇 🏠 - یک سرور MCP برای ایجاد GIF از ویدیوهای شما.
-- [bogdan01m/zapcap-mcp-server](https://github.com/bogdan01m/zapcap-mcp-server) 🐍 ☁️ - سرور MCP برای ZapCap API که تولید زیرنویس ویدیو و B-roll را از طریق زبان طبیعی فراهم می‌کند
+- [bogdanminko/zapcap-mcp-server](https://github.com/bogdanminko/zapcap-mcp-server) 🐍 ☁️ - سرور MCP برای ZapCap API که تولید زیرنویس ویدیو و B-roll را از طریق زبان طبیعی فراهم می‌کند
 - [stass/exif-mcp](https://github.com/stass/exif-mcp) 📇 🏠 🐧 🍎 🪟 - یک سرور MCP که به فرد امکان می‌دهد متادیتای تصویر مانند EXIF، XMP، JFIF و GPS را بررسی کند. این پایه و اساس را برای جستجو و تحلیل کتابخانه‌های عکس و مجموعه‌های تصویر مبتنی بر LLM فراهم می‌کند.
 - [Tommertom/sonos-ts-mcp](https://github.com/Tommertom/sonos-ts-mcp) 📇 🏠 🍎 🪟 🐧 - کنترل جامع سیستم صوتی Sonos از طریق پیاده‌سازی خالص TypeScript. دارای کشف کامل دستگاه، مدیریت پخش چند-اتاقه، کنترل صف، مرور کتابخانه موسیقی، مدیریت آلارم، اشتراک رویداد بی‌درنگ و تنظیمات EQ صوتی است. شامل بیش از ۵۰ ابزار برای اتوماسیون یکپارچه صوتی خانه هوشمند از طریق پروتکل‌های UPnP/SOAP است.
 - [sunriseapps/imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp) 🐍 🏠 🐧 🍎 🪟 - جادوی 🪄 مبتنی بر ComputerVision از ابزارهای تشخیص و ویرایش تصویر برای دستیاران هوش مصنوعی.
@@ -943,7 +943,7 @@
 - [deadletterq/mcp-opennutrition](https://github.com/deadletterq/mcp-opennutrition) 📇 🏠 - سرور MCP محلی برای جستجوی بیش از ۳۰۰,۰۰۰ غذا، اطلاعات تغذیه‌ای و بارکد از پایگاه داده OpenNutrition.
 - [dealx/mcp-server](https://github.com/DealExpress/mcp-server) ☁️ - سرور MCP برای پلتفرم DealX
 - [devflowinc/trieve](https://github.com/devflowinc/trieve/tree/main/clients/mcp-server) 🎖️ 📇 ☁️ 🏠 - خزیدن، embedding، chunk کردن، جستجو و بازیابی اطلاعات از مجموعه داده‌ها از طریق [Trieve](https://trieve.ai)
-- [Dumpling-AI/mcp-server-dumplingai](https://github.com/Dumpling-AI/mcp-server-dumplingai) 🎖️ 📇 ☁️ - دسترسی به داده‌ها، استخراج وب و APIهای تبدیل اسناد توسط [Dumpling AI](https://www.dumplingai.com/)
+- [DumplingAI/mcp-server-dumplingai](https://github.com/DumplingAI/mcp-server-dumplingai) 🎖️ 📇 ☁️ - دسترسی به داده‌ها، استخراج وب و APIهای تبدیل اسناد توسط [Dumpling AI](https://www.dumplingai.com/)
 - [emicklei/melrose-mcp](https://github.com/emicklei/melrose-mcp) 🏎️ 🏠 - عبارات موسیقی [Melrōse](https://melrōse.org) را به عنوان MIDI پخش می‌کند
 - [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn) 🐍 ☁️ - یک سرور MCP برای جستجوی Hacker News، دریافت داستان‌های برتر و موارد دیگر.
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) 🎖️ 📇 ☁️ – یک سرور Model Context Protocol (MCP) که به دستیاران هوش مصنوعی مانند Claude اجازه می‌دهد از Exa AI Search API برای جستجوهای وب استفاده کنند. این راه‌اندازی به مدل‌های هوش مصنوعی امکان می‌دهد اطلاعات وب بی‌درنگ را به روشی امن و کنترل شده دریافت کنند.
@@ -982,7 +982,7 @@
 - [QuentinCody/catalysishub-mcp-server](https://github.com/QuentinCody/catalysishub-mcp-server) 🐍 - سرور MCP غیر رسمی برای جستجو و بازیابی داده‌های علمی از پایگاه داده Catalysis Hub، که دسترسی به تحقیقات کاتالیز محاسباتی و داده‌های واکنش سطحی را فراهم می‌کند.
 - [r-huijts/opentk-mcp](https://github.com/r-huijts/opentk-mcp) 📇 ☁️ - دسترسی به اطلاعات پارلمان هلند (Tweede Kamer) شامل اسناد، مناظرات، فعالیت‌ها و موارد قانونی از طریق قابلیت‌های جستجوی ساختاریافته (بر اساس پروژه opentk توسط Bert Hubert)
 - [reading-plus-ai/mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) 📇 ☁️ - سرور MCP که تحقیق عمیق خودکار شبیه OpenAI/Perplexity، تشریح کوئری ساختاریافته و گزارش‌دهی مختصر را فراهم می‌کند.
-- [ricocf/mcp-wolframalpha](https://github.com/ricocf/mcp-wolframalpha) 🐍 🏠 ☁️ - یک سرور MCP که به دستیاران هوش مصنوعی اجازه می‌دهد از Wolfram Alpha API برای دسترسی بی‌درنگ به دانش و داده‌های محاسباتی استفاده کنند.
+- [akalaric/mcp-wolframalpha](https://github.com/akalaric/mcp-wolframalpha) 🐍 🏠 ☁️ - یک سرور MCP که به دستیاران هوش مصنوعی اجازه می‌دهد از Wolfram Alpha API برای دسترسی بی‌درنگ به دانش و داده‌های محاسباتی استفاده کنند.
 - [sascharo/gxtract](https://github.com/sascharo/gxtract) 🐍 ☁️ 🪟 🐧 🍎 - GXtract یک سرور MCP است که برای یکپارچه‌سازی با VS Code و سایر ویرایشگرهای سازگار طراحی شده است (مستندات: [sascharo.github.io/gxtract](https://sascharo.github.io/gxtract)). این سرور مجموعه‌ای از ابزارها را برای تعامل با پلتفرم GroundX فراهم می‌کند و به شما امکان می‌دهد از قابلیت‌های قدرتمند درک اسناد آن مستقیماً در محیط توسعه خود استفاده کنید.
 - [scrapeless-ai/scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server) 🐍 ☁️ - سرویس Scrapeless Model Context Protocol به عنوان یک اتصال‌دهنده سرور MCP به Google SERP API عمل می‌کند و جستجوی وب را در اکوسیستم MCP بدون خروج از آن امکان‌پذیر می‌کند.
 - [searchcraft-inc/searchcraft-mcp-server](https://github.com/searchcraft-inc/searchcraft-mcp-server) 🎖️ 📇 ☁️ - سرور MCP رسمی برای مدیریت کلاسترهای Searchcraft، ایجاد یک شاخص جستجو، تولید یک شاخص به صورت پویا با توجه به یک فایل داده و برای وارد کردن آسان داده‌ها به یک شاخص جستجو با توجه به یک فید یا فایل json محلی.
@@ -1013,11 +1013,11 @@
 - [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) 🐍 ☕ 🏠 - سرور MCP برای یکپارچه‌سازی Ghidra با دستیاران هوش مصنوعی. این پلاگین تحلیل باینری را امکان‌پذیر می‌کند و ابزارهایی برای بازرسی تابع، دکامپایل، کاوش حافظه و تحلیل import/export از طریق Model Context Protocol فراهم می‌کند.
 - [AIM-Intelligence/AIM-Guard-MCP](https://github.com/AIM-Intelligence/AIM-MCP) 📇 🏠 🍎 🪟 🐧 - سرور MCP متمرکز بر امنیت که دستورالعمل‌های ایمنی و تحلیل محتوا را برای عامل‌های هوش مصنوعی فراهم می‌کند.
 - [atomicchonk/roadrecon_mcp_server](https://github.com/atomicchonk/roadrecon_mcp_server) 🐍 🪟 🏠 سرور MCP برای تحلیل نتایج جمع‌آوری ROADrecon از شمارش tenant Azure
-- [BurtTheCoder/mcp-dnstwist](https://github.com/BurtTheCoder/mcp-dnstwist) 📇 🪟 ☁️ - سرور MCP برای dnstwist، یک ابزار قدرتمند DNS fuzzing که به شناسایی typosquatting، فیشینگ و جاسوسی شرکتی کمک می‌کند.
-- [BurtTheCoder/mcp-maigret](https://github.com/BurtTheCoder/mcp-maigret) 📇 🪟 ☁️ - سرور MCP برای maigret، یک ابزار قدرتمند OSINT که اطلاعات حساب کاربری را از منابع عمومی مختلف جمع‌آوری می‌کند. این سرور ابزارهایی برای جستجوی نام‌های کاربری در شبکه‌های اجتماعی و تحلیل URLها فراهم می‌کند.
-- [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) 📇 🪟 ☁️ - سرور MCP برای کوئری Shodan API و Shodan CVEDB. این سرور ابزارهایی برای جستجوی IP، جستجوی دستگاه، جستجوی DNS، کوئری آسیب‌پذیری، جستجوی CPE و موارد دیگر فراهم می‌کند.
-- [BurtTheCoder/mcp-virustotal](https://github.com/BurtTheCoder/mcp-virustotal) 📇 🪟 ☁️ - سرور MCP برای کوئری VirusTotal API. این سرور ابزارهایی برای اسکن URLها، تحلیل هش‌های فایل و بازیابی گزارش‌های آدرس IP فراهم می‌کند.
-- [co-browser/attestable-mcp-server](https://github.com/co-browser/attestable-mcp-server) 🐍 🏠 ☁️ 🐧 - یک سرور MCP که در یک محیط اجرای مورد اعتماد (TEE) از طریق Gramine اجرا می‌شود و گواهی از راه دور را با استفاده از [RA-TLS](https://gramine.readthedocs.io/en/stable/attestation.html) به نمایش می‌گذارد. این به یک کلاینت MCP اجازه می‌دهد سرور را قبل از اتصال تأیید کند.
+- [w0h1v/mcp-dnstwist](https://github.com/w0h1v/mcp-dnstwist) 📇 🪟 ☁️ - سرور MCP برای dnstwist، یک ابزار قدرتمند DNS fuzzing که به شناسایی typosquatting، فیشینگ و جاسوسی شرکتی کمک می‌کند.
+- [w0h1v/mcp-maigret](https://github.com/w0h1v/mcp-maigret) 📇 🪟 ☁️ - سرور MCP برای maigret، یک ابزار قدرتمند OSINT که اطلاعات حساب کاربری را از منابع عمومی مختلف جمع‌آوری می‌کند. این سرور ابزارهایی برای جستجوی نام‌های کاربری در شبکه‌های اجتماعی و تحلیل URLها فراهم می‌کند.
+- [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) 📇 🪟 ☁️ - سرور MCP برای کوئری Shodan API و Shodan CVEDB. این سرور ابزارهایی برای جستجوی IP، جستجوی دستگاه، جستجوی DNS، کوئری آسیب‌پذیری، جستجوی CPE و موارد دیگر فراهم می‌کند.
+- [w0h1v/mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) 📇 🪟 ☁️ - سرور MCP برای کوئری VirusTotal API. این سرور ابزارهایی برای اسکن URLها، تحلیل هش‌های فایل و بازیابی گزارش‌های آدرس IP فراهم می‌کند.
+- [kontext-security/attestable-mcp-server](https://github.com/kontext-security/attestable-mcp-server) 🐍 🏠 ☁️ 🐧 - یک سرور MCP که در یک محیط اجرای مورد اعتماد (TEE) از طریق Gramine اجرا می‌شود و گواهی از راه دور را با استفاده از [RA-TLS](https://gramine.readthedocs.io/en/stable/attestation.html) به نمایش می‌گذارد. این به یک کلاینت MCP اجازه می‌دهد سرور را قبل از اتصال تأیید کند.
 - [dkvdm/onepassword-mcp-server](https://github.com/dkvdm/onepassword-mcp-server) - یک سرور MCP که بازیابی امن اعتبارنامه‌ها را از 1Password برای استفاده توسط هوش مصنوعی عامل‌محور امکان‌پذیر می‌کند.
 - [firstorderai/authenticator_mcp](https://github.com/firstorderai/authenticator_mcp) 📇 🏠 🍎 🪟 🐧 – یک سرور MCP (Model Context Protocol) امن که به عامل‌های هوش مصنوعی امکان تعامل با برنامه Authenticator را می‌دهد.
 - [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) 🐍 🏠 🍎 🪟 🐧 - یک پلاگین Binary Ninja، سرور MCP و پل که [Binary Ninja](https://binary.ninja) را به طور یکپارچه با کلاینت MCP مورد علاقه شما یکپارچه می‌کند. این به شما امکان می‌دهد فرآیند انجام تحلیل باینری و مهندسی معکوس را خودکار کنید.
@@ -1086,7 +1086,7 @@
 
 - [aikts/yandex-tracker-mcp](https://github.com/aikts/yandex-tracker-mcp) 🐍 ☁️ 🏠 - سرور MCP برای Yandex Tracker. ابزارهایی برای جستجو و بازیابی اطلاعات در مورد issueها، صف‌ها، کاربران فراهم می‌کند.
 - [effytech/freshdesk-mcp](https://github.com/effytech/freshdesk_mcp) 🐍 ☁️ - سرور MCP که با Freshdesk یکپارچه می‌شود و به مدل‌های هوش مصنوعی امکان تعامل با ماژول‌های Freshdesk و انجام عملیات مختلف پشتیبانی را می‌دهد.
-- [incentivai/quickchat-ai-mcp](https://github.com/incentivai/quickchat-ai-mcp) 🐍 🏠 ☁️ - عامل مکالمه‌ای Quickchat AI خود را به عنوان یک MCP راه‌اندازی کنید تا به برنامه‌های هوش مصنوعی دسترسی بی‌درنگ به پایگاه دانش و قابلیت‌های مکالمه‌ای آن بدهید.
+- [quickchatai/quickchat-ai-mcp](https://github.com/quickchatai/quickchat-ai-mcp) 🐍 🏠 ☁️ - عامل مکالمه‌ای Quickchat AI خود را به عنوان یک MCP راه‌اندازی کنید تا به برنامه‌های هوش مصنوعی دسترسی بی‌درنگ به پایگاه دانش و قابلیت‌های مکالمه‌ای آن بدهید.
 - [nguyenvanduocit/jira-mcp](https://github.com/nguyenvanduocit/jira-mcp) 🏎️ ☁️ - یک اتصال‌دهنده MCP مبتنی بر Go برای Jira که به دستیاران هوش مصنوعی مانند Claude امکان تعامل با Atlassian Jira را می‌دهد. این ابزار یک رابط یکپارچه برای مدل‌های هوش مصنوعی برای انجام عملیات رایج Jira شامل مدیریت issue، برنامه‌ریزی sprint و انتقال گردش کار فراهم می‌کند.
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🐍 ☁️ - سرور MCP برای محصولات Atlassian (Confluence و Jira). از Confluence Cloud، Jira Cloud و Jira Server/Data Center پشتیبانی می‌کند. ابزارهای جامعی برای جستجو، خواندن، ایجاد و مدیریت محتوا در فضاهای کاری Atlassian فراهم می‌کند.
 - [tom28881/mcp-jira-server](https://github.com/tom28881/mcp-jira-server) 📇 ☁️ 🏠 - سرور MCP TypeScript جامع برای Jira با بیش از ۲۰ ابزار که گردش کار کامل مدیریت پروژه را پوشش می‌دهد: CRUD issue، مدیریت sprint، نظرات/تاریخچه، پیوست‌ها، عملیات دسته‌ای.
